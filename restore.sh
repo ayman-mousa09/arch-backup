@@ -6,16 +6,15 @@ echo "Installing official packages..."
 sudo pacman -Syu --needed - < pkglist/pkglist-repo.txt
 
 if [ -s pkglist/pkglist-aur.txt ]; then
-if ! command -v yay &>/dev/null && ! command -v paru &>/dev/null; then
-echo "Installing yay..."
-sudo pacman -S --needed --noconfirm git base-devel
-git clone https://archlinux.org /tmp/yay
-(cd /tmp/yay && makepkg -si --noconfirm)
-rm -rf /tmp/yay
+if ! command -v paru &>/dev/null; then
+echo "Installing paru..."
+sudo pacman -S --needed --noconfirm git base-devel rust
+git clone https://archlinux.org /tmp/paru
+(cd /tmp/paru && makepkg -si --noconfirm)
+rm -rf /tmp/paru
 fi
-AUR_HELPER=$(command -v paru || command -v yay)
-echo "Installing AUR packages with $AUR_HELPER..."
-$AUR_HELPER -S --needed - < pkglist/pkglist-aur.txt
+echo "Installing AUR packages with paru..."
+paru -S --needed - < pkglist/pkglist-aur.txt
 fi
 
 echo "Restoring configs..."
