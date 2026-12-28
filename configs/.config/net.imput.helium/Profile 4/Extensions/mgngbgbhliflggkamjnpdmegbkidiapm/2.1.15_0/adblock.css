@@ -1,0 +1,65 @@
+/* Premium ad block. Only loaded once Premium has turned it on. The attribute lets it
+   be turned off in tabs that are already open, with no need to reload them. */
+
+/* Keeps any ad that still reaches the player out of sight. */
+html:not([rys-ad-block-off]) :is(
+  #movie_player.ad-showing video,
+  #movie_player.ad-showing .ytp-ad-module,
+  #movie_player.ad-showing .ytp-ad-player-overlay-layout,
+  #movie_player.ad-showing .ytp-ad-image-overlay,
+  #movie_player.ad-showing .ytp-chrome-bottom
+) {
+  opacity: 0 !important;
+}
+
+/* Sponsored panels and in-feed ads. */
+html:not([rys-ad-block-off]) :is(
+  #player-ads > *,
+  ytd-action-companion-ad-renderer,
+  ytd-companion-slot-renderer,
+  ytd-player-legacy-desktop-watch-ads-renderer,
+  ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-ads"],
+  ytd-ad-slot-renderer,
+  ytd-rich-item-renderer:has(> #content > ytd-ad-slot-renderer),
+  ytd-in-feed-ad-layout-renderer,
+  ytd-banner-promo-renderer,
+  ytd-compact-promoted-video-renderer,
+  ytd-promoted-video-renderer,
+  #masthead-ad
+) {
+  display: none !important;
+}
+
+/* YouTube's ads for itself: the "YouTube featured" banner selling Premium and its trial,
+   the promo blocks like it, and the small "Try YouTube Premium" pop-up. The row a
+   banner sits in goes too, so the home page closes up around it. */
+html:not([rys-ad-block-off]) :is(
+  ytd-statement-banner-renderer,
+  ytd-brand-video-singleton-renderer,
+  ytd-primetime-promo-renderer,
+  ytd-mealbar-promo-renderer,
+  ytd-rich-section-renderer:has(> #content > :is(ytd-statement-banner-renderer, ytd-brand-video-singleton-renderer, ytd-primetime-promo-renderer))
+) {
+  display: none !important;
+}
+
+/* YouTube's "Ad blockers are not allowed" warning, and the dimmed layer behind it.
+   Only dialogs holding that warning are matched, so age checks still show. The ad
+   block script also closes it, which lets the page scroll again. YouTube marks a
+   closed dialog aria-hidden, and its dimmed layer is shared with other dialogs, so
+   that's only hidden while the warning is open. */
+html:not([rys-ad-block-off]) :is(
+  ytd-enforcement-message-view-model,
+  tp-yt-paper-dialog:has(ytd-enforcement-message-view-model)
+),
+html:not([rys-ad-block-off]) body:has(tp-yt-paper-dialog:not([aria-hidden="true"]) ytd-enforcement-message-view-model) tp-yt-iron-overlay-backdrop {
+  display: none !important;
+}
+
+/* YouTube's "Experiencing interruptions?" message. */
+html:not([rys-ad-block-off]) :is(
+  [rys-interruption-message],
+  .ytSnackbarContainerOpened:has(> .snackbarViewModelSwipeable > .snackbarViewModelEngagementBarWrapper .ytAttributedStringWhiteSpacePreWrap[style])
+) {
+  display: none !important;
+}

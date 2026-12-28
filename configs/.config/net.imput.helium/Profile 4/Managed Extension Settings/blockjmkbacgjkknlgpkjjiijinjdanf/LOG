@@ -1,0 +1,5 @@
+2026/12/28-10:42:09.389 cf8 Recovering log #31
+2026/12/28-10:42:09.389 cf8 Level-0 table #33: started
+2026/12/28-10:42:09.389 cf8 Level-0 table #33: 0 bytes OK
+2026/12/28-10:42:09.410 cf8 Delete type=0 #31
+2026/12/28-10:42:09.410 cf8 Delete type=3 #29

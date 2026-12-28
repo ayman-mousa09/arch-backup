@@ -17,9 +17,9 @@ echo "Installing AUR packages with paru..."
 paru -S --needed - < pkglist/pkglist-aur.txt
 fi
 
-echo "Restoring configs..."
+echo "Restoring all ~/.config folders and shell files..."
 mkdir -p ~/.config
-cp -r configs/{nvim,kitty,hypr,waybar,fish} ~/.config/ 2>/dev/null || true
+rsync -a configs/.config/ ~/.config/
 cp configs/.bashrc configs/.zshrc ~/ 2>/dev/null || true
 
 echo "Done! Review hardware-specific Hyprland settings (monitors/GPU) before rebooting."

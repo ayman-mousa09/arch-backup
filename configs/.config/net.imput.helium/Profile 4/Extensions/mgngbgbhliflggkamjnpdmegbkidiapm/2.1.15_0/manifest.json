@@ -1,0 +1,46 @@
+{
+   "action": {
+      "default_icon": "icon128.png",
+      "default_popup": "popup.html",
+      "default_title": "Remove Youtube Shorts"
+   },
+   "background": {
+      "service_worker": "background.js",
+      "type": "module"
+   },
+   "content_scripts": [ {
+      "all_frames": true,
+      "js": [ "content.js" ],
+      "matches": [ "*://*.youtube.com/*" ],
+      "run_at": "document_start"
+   }, {
+      "js": [ "pipBridge.js" ],
+      "matches": [ "*://*.youtube.com/*" ],
+      "run_at": "document_idle",
+      "world": "MAIN"
+   } ],
+   "description": "Remove YouTube Shorts, block ads, hide distractions, track habits, stay focused and customize YouTube with themes, PiP and more.",
+   "externally_connectable": {
+      "matches": [ "https://remove-yt-shorts.arktechplugins.com/*" ]
+   },
+   "host_permissions": [ "*://*.youtube.com/*" ],
+   "icons": {
+      "128": "icon128.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAkE+R0OJ9r6JHq7e5BBKhX/7iOfL/ziIgh6PXb3Fn5FCMHwm6rF/hWn9qNq0zSEWt0/PfgACyVNxkNG9sOGdbdjI70ZEZ8YMeJlsPht9xreeL4JPsW8LGUiWno6869fyKNw1qWzOYe3j+bNO9UDXGNcmmhr0mAqGxMAz5pg7T/+eJxbF+60dxdc63hniwnvQqvdYFtJwrXjg/1vmCjaattziHFhyZoXKmYarnzSq3preYA++QLGtrK9mxQiCcDFMrEYg2Du/8fLPMyyJH+x1bEh+3QUd8HPFhouKXSA9tU39v0OasYudYI1T3vRxPzYvnEk9iMCPsP5ukcbsFmONLJwIDAQAB",
+   "manifest_version": 3,
+   "minimum_chrome_version": "92",
+   "name": "Remove YouTube Shorts",
+   "options_page": "options.html",
+   "permissions": [ "storage", "scripting", "unlimitedStorage" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "2.1.15",
+   "web_accessible_resources": [ {
+      "matches": [ "*://*.youtube.com/*" ],
+      "resources": [ "options.html", "icon128.png", "fonts/figtree.woff2" ],
+      "use_dynamic_url": true
+   }, {
+      "matches": [ "*://*.youtube.com/*" ],
+      "resources": [ "pip.js", "wellbeing.js", "updateCard.js", "settingsModal.js", "channelRules.js", "subscriptions.js" ]
+   } ]
+}

@@ -1,0 +1,16 @@
+/* Force 0px border-radius on all browser UI elements */
+* {
+  border-radius: 0px !important;
+}
+
+/* Specific overrides for stubborn Firefox/LibreWolf UI components */
+.tab-background,
+#urlbar-background,
+#searchbar,
+menupopup,
+panel,
+tooltip,
+button,
+toolbarbutton {
+  border-radius: 0px !important;
+}

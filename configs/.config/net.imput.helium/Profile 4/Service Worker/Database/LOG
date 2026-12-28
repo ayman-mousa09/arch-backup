@@ -1,0 +1,5 @@
+2026/12/28-10:42:08.350 cfb Recovering log #27
+2026/12/28-10:42:08.352 cfb Level-0 table #29: started
+2026/12/28-10:42:08.375 cfb Level-0 table #29: 619 bytes OK
+2026/12/28-10:42:08.412 cfb Delete type=0 #27
+2026/12/28-10:42:08.412 cfb Delete type=3 #25

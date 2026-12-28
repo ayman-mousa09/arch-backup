@@ -1,0 +1,6 @@
+file:///home/ayman/Downloads/programming_idk/idk.blood {"mtime":1798452960168,"ctime":1798452960168,"size":0,"etag":"3h7el23h40","orphaned":false,"typeId":""}
+namespace idk
+
+pub fn main() needs { std.sys.Stdio } fails { std.sys.IoError } {
+    std.sys.Stdio.write_out("hello\n")?
+}

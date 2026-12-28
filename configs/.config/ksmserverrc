@@ -1,0 +1,8 @@
+[Session: saved at previous logout]
+clientId1=1099c3e6e7000179596701800000111590001
+count=1
+discardCommand1[$e]=rm,-f,$HOME/.cache/sessions/Thunar-1099c3e6e7000179596701800000111590001
+program1=Thunar
+restartCommand1=Thunar,--sm-client-id,1099c3e6e7000179596701800000111590001,--daemon
+restartStyleHint1=0
+userId1=ayman

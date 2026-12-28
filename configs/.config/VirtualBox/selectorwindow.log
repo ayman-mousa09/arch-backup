@@ -1,0 +1,21 @@
+00:00:00.659120 VirtualBox GUI VM Selector Window 7.2.24 r175303 linux.amd64 (Dec 15 2026 12:27:30) release log
+00:00:00.659123 Log opened 2026-12-27T20:25:54.928220000Z
+00:00:00.659123 Build Type: release
+00:00:00.659126 OS Product: Linux
+00:00:00.659127 OS Release: 7.3.10-arch1-1
+00:00:00.659128 OS Version: #1 SMP PREEMPT_DYNAMIC Sat, 19 Dec 2026 13:54:32 +0000
+00:00:00.659165 DMI Product Name: HP 255 G8 Notebook PC
+00:00:00.659173 DMI Product Version: Type1ProductConfigId
+00:00:00.659179 Firmware type: UEFI
+00:00:00.659457 Secure Boot: Disabled
+00:00:00.659527 Host RAM: 5859MB (5.7GB) total, 2794MB (2.7GB) available
+00:00:00.659531 Executable: /usr/lib/virtualbox/VirtualBox
+00:00:00.659531 Process ID: 33836
+00:00:00.659531 Package type: LINUX_64BITS_GENERIC (OSE)
+00:00:00.659609 Qt version: 6.12.1
+00:00:00.660651 GUI: UIMediumEnumerator: Initial medium-enumeration finished!
+00:00:00.682860 GUI: UIMediumEnumerator: Medium-enumeration started...
+00:00:01.731408 GUI: UIDesktopWidgetWatchdog::sltHandleHostScreenAvailableGeometryCalculated: Screen 0 work area is actually resized to: 0x0 x 1920x1080
+00:00:01.761504 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:05:10.735411 GUI: UICommon: Handling aboutToQuit request..
+00:05:11.127701 GUI: UICommon: aboutToQuit request handled!

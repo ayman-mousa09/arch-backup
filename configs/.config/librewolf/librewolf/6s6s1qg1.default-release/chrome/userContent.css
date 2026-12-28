@@ -1,0 +1,4 @@
+/* Force 0px border-radius on webpages and internal about: pages */
+* {
+  border-radius: 0px !important;
+}

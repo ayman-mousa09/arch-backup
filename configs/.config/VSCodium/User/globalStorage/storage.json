@@ -1,0 +1,80 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "ccd1ece46443673eb708f8864f10644aea53b3f8cd15091973575f7126824fb2",
+    "telemetry.devDeviceId": "33b9d92b-8ba3-4fdd-880f-ec8aa1d81478",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [],
+        "emptyWindows": [
+            {
+                "backupFolder": "1797014347717"
+            }
+        ]
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {},
+        "emptyWindows": {
+            "1797014347717": "__default__profile__"
+        }
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#24273a",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#cad3f5",
+            "background": "#24273a",
+            "editorBackground": "#24273a",
+            "titleBarBackground": "#181926",
+            "titleBarInactiveBackground": "#181926",
+            "titleBarBorder": "rgba(0, 0, 0, 0)",
+            "activityBarBackground": "#181926",
+            "activityBarBorder": "rgba(0, 0, 0, 0)",
+            "modernActivityBarBackground": "#181926",
+            "modernActivityBarInactiveBackground": "#181926",
+            "modernActivityBarBorder": "#373a4d",
+            "modernPanelBorder": "#373a4d",
+            "modernUIShellBackground": "#181926",
+            "modernUIInactiveShellBackground": "#181926",
+            "sideBarBackground": "#1e2030",
+            "sideBarBorder": "rgba(0, 0, 0, 0)",
+            "panelBackground": "#24273a",
+            "editorGroupBorder": "#5b6078",
+            "editorBorder": "#373a4d",
+            "surfaceBackground": "#1e2030",
+            "surfaceBorder": "#373a4d",
+            "agentsPanelBackground": "#1e2030",
+            "agentsPanelBorder": "rgba(202, 211, 245, 0.15)",
+            "statusBarBackground": "#181926",
+            "statusBarBorder": "rgba(0, 0, 0, 0)",
+            "statusBarNoFolderBackground": "#181926"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 48,
+            "sideBarWidth": 0,
+            "auxiliaryBarWidth": 0,
+            "statusBarHeight": 22,
+            "windowBorder": false,
+            "modernUI": false,
+            "modernUICompact": false
+        }
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "backupPath": "/home/ayman/.config/VSCodium/Backups/1797014347717",
+            "uiState": {
+                "mode": 0,
+                "x": 16,
+                "y": 10,
+                "width": 1920,
+                "height": 1080
+            }
+        },
+        "openedWindows": []
+    }
+}

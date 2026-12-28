@@ -1,0 +1,11 @@
+[Favorites-org.kde.plasma.kicker.favorites.instance-75-d2ce5759-a91f-48bb-b5bd-acabd982c463]
+ordering=applications:librewolf.desktop,applications:vmware-workstation.desktop,applications:io.github.kolunmi.Bazaar.desktop,applications:Waydroid.desktop
+
+[Favorites-org.kde.plasma.kicker.favorites.instance-75-global]
+ordering=applications:librewolf.desktop,applications:vmware-workstation.desktop,applications:io.github.kolunmi.Bazaar.desktop,applications:Waydroid.desktop
+
+[Favorites-org.kde.plasma.kickoff.favorites.instance-3-d2ce5759-a91f-48bb-b5bd-acabd982c463]
+ordering=preferred://browser,org.kde.kontact.desktop,systemsettings.desktop,org.kde.dolphin.desktop,org.kde.discover.desktop
+
+[Favorites-org.kde.plasma.kickoff.favorites.instance-3-global]
+ordering=preferred://browser,org.kde.kontact.desktop,systemsettings.desktop,org.kde.dolphin.desktop,org.kde.discover.desktop

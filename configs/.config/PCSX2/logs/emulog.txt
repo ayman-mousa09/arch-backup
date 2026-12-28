@@ -1,0 +1,20 @@
+[    0.0946] Loaded translation file for language en-US
+[    0.0994] PCSX2 v2.6.2
+[    0.0995] Savestate version: 0x9a550000
+[    0.0995] 
+[    0.0995] 
+[    0.0995] Host Machine Init:
+[    0.1006]   Operating System = Arch Linux rolling
+[    0.1007]   Available RAM    = 1964 MB (1.92 GB)
+[    0.1007]   Physical RAM     = 5859 MB (5.72 GB)
+[    0.1007] 
+[    0.1007]   Processor        = AMD Athlon Silver 3050U with
+[    0.1007]   Core Count       = 2 cores
+[    0.1007]   Thread Count     = 2 threads
+[    0.1007]   Cluster Count    = 1 clusters
+[    0.1007] CPU Extensions Detected:
+[    0.1008]   AVX AVX2
+[    0.1008] 
+[    0.1192] SDLInputSource: Using Controller DB from resources.
+[    0.2760] SDLInputSource: 721 gamepad mappings are loaded.
+[   21.5886] Releasing host memory for virtual systems...
